@@ -1465,6 +1465,17 @@
       "slot": 1,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-11-30|kjv|2 timothy 2:22 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122228157956575004",
+      "posted_at": "2026-11-30T00:26:36.794982+02:00",
+      "reference": "2 Timothy 2:22 (KJV)",
+      "rotation_index": 137,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
