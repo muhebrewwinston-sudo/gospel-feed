@@ -1432,6 +1432,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-11-29|kjv|psalm 98:3 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122228070236575004",
+      "posted_at": "2026-11-29T10:02:43.991478+02:00",
+      "reference": "Psalm 98:3 (KJV)",
+      "rotation_index": 134,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
