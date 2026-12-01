@@ -1520,6 +1520,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-01|kjv|psalm 84:2 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122228314748575004",
+      "posted_at": "2026-12-01T08:24:55.272082+02:00",
+      "reference": "Psalm 84:2 (KJV)",
+      "rotation_index": 142,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
