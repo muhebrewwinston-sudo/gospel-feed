@@ -1553,6 +1553,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-02|kjv|psalm 86:15 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122228446250575004",
+      "posted_at": "2026-12-02T10:22:15.771112+02:00",
+      "reference": "Psalm 86:15 (KJV)",
+      "rotation_index": 145,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
