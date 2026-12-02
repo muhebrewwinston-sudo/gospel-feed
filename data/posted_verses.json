@@ -1586,6 +1586,17 @@
       "slot": 1,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-03|kjv|psalm 86:5 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122228521484575004",
+      "posted_at": "2026-12-03T00:11:15.323891+02:00",
+      "reference": "Psalm 86:5 (KJV)",
+      "rotation_index": 148,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
