@@ -1542,6 +1542,17 @@
       "slot": 1,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-02|kjv|psalm 73:28 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122228408648575004",
+      "posted_at": "2026-12-02T02:53:37.487591+02:00",
+      "reference": "Psalm 73:28 (KJV)",
+      "rotation_index": 144,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
