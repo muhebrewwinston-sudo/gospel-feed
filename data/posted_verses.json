@@ -1641,6 +1641,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-04|kjv|romans 1:8 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122228749304575004",
+      "posted_at": "2026-12-04T12:36:04.936937+02:00",
+      "reference": "Romans 1:8 (KJV)",
+      "rotation_index": 153,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
