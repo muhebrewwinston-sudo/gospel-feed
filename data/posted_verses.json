@@ -1685,6 +1685,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "strength"
+    },
+    "2026-12-05|kjv|psalm 86:2 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122228830934575004",
+      "posted_at": "2026-12-05T04:50:18.235374+02:00",
+      "reference": "Psalm 86:2 (KJV)",
+      "rotation_index": 157,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
