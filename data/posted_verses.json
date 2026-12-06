@@ -1784,6 +1784,17 @@
       "slot": 3,
       "source": "kjv",
       "theme": "hope"
+    },
+    "2026-12-07|kjv|psalm 103:1 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122229077816575004",
+      "posted_at": "2026-12-07T00:36:53.428469+02:00",
+      "reference": "Psalm 103:1 (KJV)",
+      "rotation_index": 166,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
