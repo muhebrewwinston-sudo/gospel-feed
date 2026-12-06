@@ -1773,6 +1773,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-06|kjv|psalm 35:9 (kjv)|five-hour-slot-3": {
+      "media": "photo",
+      "post_id": "383365871537147_122229061370575004",
+      "posted_at": "2026-12-06T20:57:55.401365+02:00",
+      "reference": "Psalm 35:9 (KJV)",
+      "rotation_index": 165,
+      "schedule": "five-hour",
+      "slot": 3,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
