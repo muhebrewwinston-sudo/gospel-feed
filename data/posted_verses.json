@@ -1795,6 +1795,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-07|kjv|psalm 13:5 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122229095360575004",
+      "posted_at": "2026-12-07T04:23:16.641514+02:00",
+      "reference": "Psalm 13:5 (KJV)",
+      "rotation_index": 167,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
