@@ -1839,6 +1839,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "strength"
+    },
+    "2026-12-08|kjv|psalm 71:5 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122229228542575004",
+      "posted_at": "2026-12-08T06:47:05.549340+02:00",
+      "reference": "Psalm 71:5 (KJV)",
+      "rotation_index": 171,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
