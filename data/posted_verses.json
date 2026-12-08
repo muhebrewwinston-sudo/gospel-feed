@@ -1883,6 +1883,17 @@
       "slot": 1,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-09|kjv|psalm 119:81 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122229314744575004",
+      "posted_at": "2026-12-09T00:09:11.964212+02:00",
+      "reference": "Psalm 119:81 (KJV)",
+      "rotation_index": 175,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
