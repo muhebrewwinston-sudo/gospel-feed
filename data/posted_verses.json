@@ -1927,6 +1927,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-10|kjv|romans 16:24 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122229447320575004",
+      "posted_at": "2026-12-10T03:12:00.587488+02:00",
+      "reference": "Romans 16:24 (KJV)",
+      "rotation_index": 179,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
