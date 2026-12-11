@@ -1971,6 +1971,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-11|kjv|luke 8:48 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122229609494575004",
+      "posted_at": "2026-12-11T05:59:31.459617+02:00",
+      "reference": "Luke 8:48 (KJV)",
+      "rotation_index": 183,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "peace"
     }
   }
 }
