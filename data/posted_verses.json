@@ -2026,6 +2026,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "hope"
+    },
+    "2026-12-12|kjv|jeremiah 15:16 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122229741518575004",
+      "posted_at": "2026-12-12T10:00:30.101308+02:00",
+      "reference": "Jeremiah 15:16 (KJV)",
+      "rotation_index": 188,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
