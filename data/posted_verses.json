@@ -2015,6 +2015,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-12|kjv|1 corinthians 1:9 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122229721178575004",
+      "posted_at": "2026-12-12T05:51:42.939825+02:00",
+      "reference": "1 Corinthians 1:9 (KJV)",
+      "rotation_index": 187,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
