@@ -2092,6 +2092,17 @@
       "slot": 1,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-14|kjv|isaiah 52:7 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122229954272575004",
+      "posted_at": "2026-12-14T04:15:37.724221+02:00",
+      "reference": "Isaiah 52:7 (KJV)",
+      "rotation_index": 194,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "peace"
     }
   }
 }
