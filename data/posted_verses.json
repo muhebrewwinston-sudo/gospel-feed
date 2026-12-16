@@ -2169,6 +2169,17 @@
       "slot": 2,
       "source": "kjv",
       "theme": "hope"
+    },
+    "2026-12-16|kjv|isaiah 29:19 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122230217528575004",
+      "posted_at": "2026-12-16T03:48:35.249702+02:00",
+      "reference": "Isaiah 29:19 (KJV)",
+      "rotation_index": 201,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
