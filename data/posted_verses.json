@@ -2257,6 +2257,17 @@
       "slot": 2,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-17|kjv|galatians 3:26 (kjv)|five-hour-slot-3": {
+      "media": "photo",
+      "post_id": "383365871537147_122230440650575004",
+      "posted_at": "2026-12-17T19:00:09.186440+02:00",
+      "reference": "Galatians 3:26 (KJV)",
+      "rotation_index": 209,
+      "schedule": "five-hour",
+      "slot": 3,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
