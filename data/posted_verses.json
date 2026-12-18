@@ -2301,6 +2301,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-18|kjv|acts 4:33 (kjv)|five-hour-slot-3": {
+      "media": "photo",
+      "post_id": "383365871537147_122230554746575004",
+      "posted_at": "2026-12-18T18:33:00.303144+02:00",
+      "reference": "Acts 4:33 (KJV)",
+      "rotation_index": 213,
+      "schedule": "five-hour",
+      "slot": 3,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
