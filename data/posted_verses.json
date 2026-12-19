@@ -2323,6 +2323,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-19|kjv|acts 11:24 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122230628660575004",
+      "posted_at": "2026-12-19T07:48:29.899353+02:00",
+      "reference": "Acts 11:24 (KJV)",
+      "rotation_index": 215,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
