@@ -2356,6 +2356,17 @@
       "slot": 2,
       "source": "kjv",
       "theme": "hope"
+    },
+    "2026-12-20|kjv|psalm 123:2 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122230716716575004",
+      "posted_at": "2026-12-20T01:48:24.214000+02:00",
+      "reference": "Psalm 123:2 (KJV)",
+      "rotation_index": 218,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
