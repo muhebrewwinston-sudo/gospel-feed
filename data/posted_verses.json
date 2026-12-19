@@ -2334,6 +2334,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-19|kjv|psalm 35:27 (kjv)|five-hour-slot-2": {
+      "media": "photo",
+      "post_id": "383365871537147_122230655102575004",
+      "posted_at": "2026-12-19T13:21:01.863624+02:00",
+      "reference": "Psalm 35:27 (KJV)",
+      "rotation_index": 216,
+      "schedule": "five-hour",
+      "slot": 2,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
