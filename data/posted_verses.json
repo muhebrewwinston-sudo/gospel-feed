@@ -2411,6 +2411,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "hope"
+    },
+    "2026-12-21|kjv|psalm 43:5 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122230857458575004",
+      "posted_at": "2026-12-21T08:33:22.443555+02:00",
+      "reference": "Psalm 43:5 (KJV)",
+      "rotation_index": 223,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
