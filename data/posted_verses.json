@@ -2521,6 +2521,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-23|kjv|psalm 71:22 (kjv)|five-hour-slot-2": {
+      "media": "photo",
+      "post_id": "383365871537147_122231155394575004",
+      "posted_at": "2026-12-23T14:57:46.874379+02:00",
+      "reference": "Psalm 71:22 (KJV)",
+      "rotation_index": 233,
+      "schedule": "five-hour",
+      "slot": 2,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
