@@ -2499,6 +2499,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "strength"
+    },
+    "2026-12-23|kjv|psalm 142:3 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122231099966575004",
+      "posted_at": "2026-12-23T03:10:53.497886+02:00",
+      "reference": "Psalm 142:3 (KJV)",
+      "rotation_index": 231,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
