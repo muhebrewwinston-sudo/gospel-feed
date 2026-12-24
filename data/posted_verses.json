@@ -2554,6 +2554,17 @@
       "slot": 4,
       "source": "kjv",
       "theme": "hope"
+    },
+    "2026-12-24|kjv|psalm 5:7 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122231216258575004",
+      "posted_at": "2026-12-24T03:16:13.866220+02:00",
+      "reference": "Psalm 5:7 (KJV)",
+      "rotation_index": 236,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
