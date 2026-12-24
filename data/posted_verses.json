@@ -2565,6 +2565,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-24|kjv|romans 15:4 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122231243360575004",
+      "posted_at": "2026-12-24T08:52:35.081204+02:00",
+      "reference": "Romans 15:4 (KJV)",
+      "rotation_index": 237,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "hope"
     }
   }
 }
