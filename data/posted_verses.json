@@ -2664,6 +2664,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-26|kjv|psalm 86:16 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122231476862575004",
+      "posted_at": "2026-12-26T08:50:35.047720+02:00",
+      "reference": "Psalm 86:16 (KJV)",
+      "rotation_index": 246,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
