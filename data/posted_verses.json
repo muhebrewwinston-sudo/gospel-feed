@@ -2653,6 +2653,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-26|kjv|1 thessalonians 5:28 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122231452460575004",
+      "posted_at": "2026-12-26T03:00:20.027239+02:00",
+      "reference": "1 Thessalonians 5:28 (KJV)",
+      "rotation_index": 245,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
