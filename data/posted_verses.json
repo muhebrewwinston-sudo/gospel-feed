@@ -2741,6 +2741,17 @@
       "slot": 3,
       "source": "kjv",
       "theme": "guidance"
+    },
+    "2026-12-28|kjv|psalm 89:15 (kjv)|five-hour-slot-4": {
+      "media": "photo",
+      "post_id": "383365871537147_122231685788575004",
+      "posted_at": "2026-12-28T02:50:14.086697+02:00",
+      "reference": "Psalm 89:15 (KJV)",
+      "rotation_index": 253,
+      "schedule": "five-hour",
+      "slot": 4,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
