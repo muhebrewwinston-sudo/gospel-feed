@@ -2807,6 +2807,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "strength"
+    },
+    "2026-12-29|kjv|zechariah 8:19 (kjv)|five-hour-slot-2": {
+      "media": "photo",
+      "post_id": "383365871537147_122231887988575004",
+      "posted_at": "2026-12-29T16:22:58.460464+02:00",
+      "reference": "Zechariah 8:19 (KJV)",
+      "rotation_index": 259,
+      "schedule": "five-hour",
+      "slot": 2,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
