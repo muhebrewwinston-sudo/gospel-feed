@@ -2884,6 +2884,17 @@
       "slot": 3,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-31|kjv|psalm 106:1 (kjv)|five-hour-slot-0": {
+      "media": "photo",
+      "post_id": "383365871537147_122232054776575004",
+      "posted_at": "2026-12-31T03:34:00.814606+02:00",
+      "reference": "Psalm 106:1 (KJV)",
+      "rotation_index": 266,
+      "schedule": "five-hour",
+      "slot": 0,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
