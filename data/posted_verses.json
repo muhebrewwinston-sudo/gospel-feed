@@ -2895,6 +2895,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "love"
+    },
+    "2026-12-31|kjv|psalm 25:10 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122232084854575004",
+      "posted_at": "2026-12-31T09:30:36.324962+02:00",
+      "reference": "Psalm 25:10 (KJV)",
+      "rotation_index": 267,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "love"
     }
   }
 }
