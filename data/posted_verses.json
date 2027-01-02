@@ -3005,6 +3005,17 @@
       "slot": 0,
       "source": "kjv",
       "theme": "strength"
+    },
+    "2027-01-02|kjv|psalm 25:12 (kjv)|five-hour-slot-1": {
+      "media": "photo",
+      "post_id": "383365871537147_122232317654575004",
+      "posted_at": "2027-01-02T09:18:44.316305+02:00",
+      "reference": "Psalm 25:12 (KJV)",
+      "rotation_index": 277,
+      "schedule": "five-hour",
+      "slot": 1,
+      "source": "kjv",
+      "theme": "guidance"
     }
   }
 }
